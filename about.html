@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate DNA - Finova Bank</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .inner-hero {
+            background: linear-gradient(135deg, #0A2540 0%, #1A365D 100%);
+            color: #FFF; padding: 140px 0 80px 0; text-align: center;
+        }
+        .timeline {
+            position: relative; max-width: 800px; margin: 0 auto; padding: 40px 0;
+        }
+        .timeline::after {
+            content: ''; position: absolute; width: 4px; background: var(--primary); top: 0; bottom: 0; left: 50%; margin-left: -2px;
+        }
+        .timeline-container {
+            padding: 10px 40px; position: relative; background: inherit; width: 50%;
+        }
+        .timeline-container::after {
+            content: ''; position: absolute; width: 20px; height: 20px; right: -10px; background-color: var(--bg-white); border: 4px solid var(--accent); top: 15px; border-radius: 50%; z-index: 1;
+        }
+        .left { left: 0; }
+        .right { left: 50%; }
+        .right::after { left: -10px; }
+        @media (max-width: 600px) {
+            .timeline::after { left: 31px; }
+            .timeline-container { width: 100%; padding-left: 70px; padding-right: 25px; }
+            .timeline-container::after { left: 21px; }
+            .right { left: 0px; }
+        }
+    </style>
+</head>
+<body>
+    <div id="preloader"><div class="spinner"></div></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Finova <span>Bank</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="loans.html" class="nav-link">Loans</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-accent">Open Account</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="inner-hero">
+        <h1 style="font-size: 3rem;">Our Corporate Philosophy</h1>
+        <p style="opacity: 0.9; margin-top: 10px;">The legacy, foundational principles, and elite structural vision governing Finova Bank.</p>
+    </div>
+
+    <section class="section-padding container reveal">
+        <div class="grid-2" style="margin-bottom: 60px;">
+            <div>
+                <h2 class="section-title">Our Foundational Narrative</h2>
+                <p style="color: var(--text-light); margin-top: 15px;">Finova Bank was founded to re-engineer traditional legacy banking. We replaced sluggish clearing pipelines with modern digital ledgers, bringing enterprise-grade financial control directly to institutional and private clients.</p>
+            </div>
+            <div class="glass-card" style="background: var(--primary); color: #FFF;">
+                <h3>The Mission Core</h3>
+                <p style="opacity:0.9; margin-top:10px;">To deliver high-speed financial infrastructure globally, combining elite data security layers with transparent operations.</p>
+            </div>
+        </div>
+
+        <div class="grid-3 text-center">
+            <div class="glass-card">
+                <div style="font-size:2rem; margin-bottom:10px;">👁️‍🗨️</div>
+                <h3>The Vision Blueprint</h3>
+                <p style="color:var(--text-light); margin-top:10px;">To serve as the secure cross-border wealth clearance baseline network for both emerging digital entities and classic conglomerates.</p>
+            </div>
+            <div class="glass-card">
+                <div style="font-size:2rem; margin-bottom:10px;">💎</div>
+                <h3>Core Integrity Values</h3>
+                <p style="color:var(--text-light); margin-top:10px;">Absolute operational transparency, uncompromised technological security, and relentless refinement of user interfaces.</p>
+            </div>
+            <div class="glass-card">
+                <div style="font-size:2rem; margin-bottom:10px;">👑</div>
+                <h3>Regulatory Fidelity</h3>
+                <p style="color:var(--text-light); margin-top:10px;">Maintaining strict compliance with global central monetary authorities to preserve systemic risk mitigation patterns.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding reveal" style="background: #FFF;">
+        <div class="container">
+            <h2 class="section-title text-center">Our Banking Journey</h2>
+            <div class="timeline">
+                <div class="timeline-container left">
+                    <div class="glass-card">
+                        <h4>2018 — Structural Inception</h4>
+                        <p style="color:var(--text-light); margin-top:5px;">Secured preliminary institutional regulatory operating charters in Tamil Nadu, establishing core computing arrays.</p>
+                    </div>
+                </div>
+                <div class="timeline-container right">
+                    <div class="glass-card">
+                        <h4>2021 — Scale Acceleration</h4>
+                        <p style="color:var(--text-light); margin-top:5px;">Expanded the physical branch footprint across major trade zones while processing over 1 Million active retail portfolios.</p>
+                    </div>
+                </div>
+                <div class="timeline-container left">
+                    <div class="glass-card">
+                        <h4>2026 — Next-Gen Sovereignty</h4>
+                        <p style="color:var(--text-light); margin-top:5px;">Implemented high-performance ledger pipelines executing transactions globally with zero downtime.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding container reveal">
+        <h2 class="section-title text-center">Executive Command Counsel</h2>
+        <p class="section-subtitle text-center">The elite industry vectors orchestrating our financial architecture execution frameworks.</p>
+        <div class="grid-3">
+            <div class="glass-card text-center">
+                <div style="width:100px; height:100px; background:#E2E8F0; border-radius:50%; margin:0 auto 20px auto; display:flex; align-items:center; justify-content:center; font-weight:bold; color:var(--primary);">AK</div>
+                <h3>Arvind Krishnan</h3>
+                <p style="color:var(--accent-hover); font-weight:600; font-size:0.9rem;">Chief Executive Officer</p>
+                <p style="color:var(--text-light); font-size:0.85rem; margin-top:10px;">Former International Liquidity Manager with 22 years scaling sovereign banking operations.</p>
+            </div>
+            <div class="glass-card text-center">
+                <div style="width:100px; height:100px; background:#E2E8F0; border-radius:50%; margin:0 auto 20px auto; display:flex; align-items:center; justify-content:center; font-weight:bold; color:var(--primary);">MN</div>
+                <h3>Meera Nair</h3>
+                <p style="color:var(--accent-hover); font-weight:600; font-size:0.9rem;">Chief Technology Engineer</p>
+                <p style="color:var(--text-light); font-size:0.85rem; margin-top:10px;">Architect of distributed high-throughput financial database security solutions.</p>
+            </div>
+            <div class="glass-card text-center">
+                <div style="width:100px; height:100px; background:#E2E8F0; border-radius:50%; margin:0 auto 20px auto; display:flex; align-items:center; justify-content:center; font-weight:bold; color:var(--primary);">RC</div>
+                <h3>Rohan Chawla</h3>
+                <p style="color:var(--accent-hover); font-weight:600; font-size:0.9rem;">Head of Compliance Risk</p>
+                <p style="color:var(--text-light); font-size:0.85rem; margin-top:10px;">Sovereign banking policy expert governing systematic transaction safety frameworks.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-bottom text-center" style="margin-top:0; padding-top:0; border:none;">
+            <p>&copy; 2026 Finova Bank Ltd. All global sovereign operational rights reserved structurally.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Communications - Finova Bank</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .inner-hero {
+            background: linear-gradient(135deg, #0A2540 0%, #1A365D 100%);
+            color: #FFF; padding: 140px 0 80px 0; text-align: center;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block; margin-bottom: 8px; font-weight: 600; color: var(--primary);
+        }
+        .form-control {
+            width: 100%; padding: 12px 16px; border: 1px solid #E2E8F0; border-radius: 6px; font-size: 1rem; transition: var(--transition);
+        }
+        .form-control:focus {
+            outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0, 212, 178, 0.2);
+        }
+        /* FAQ Integration Parameters */
+        .faq-item { background: var(--bg-white); border: 1px solid var(--glass-border); border-radius: 8px; margin-bottom: 16px; overflow: hidden;}
+        .faq-header { padding: 20px 24px; background: #F8FAFC; cursor: pointer; font-weight: 600; display: flex; justify-content: space-between; color: var(--primary);}
+        .faq-content { padding: 0 24px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out, padding 0.3s ease-out; color: var(--text-light);}
+        .faq-item.active .faq-content { padding: 20px 24px; max-height: 200px; }
+    </style>
+</head>
+<body>
+    <div id="preloader"><div class="spinner"></div></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Finova <span>Bank</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="loans.html" class="nav-link">Loans</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-accent">Open Account</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="inner-hero">
+        <h1 style="font-size: 3rem;">Connect With Our Support Network</h1>
+        <p style="opacity: 0.9; margin-top: 10px;">Direct communication channels to our corporate compliance and customer operations teams.</p>
+    </div>
+
+    <section class="section-padding container reveal">
+        <div class="grid-2" style="align-items: start; gap: 50px;">
+            
+            <div class="glass-card">
+                <h3 style="margin-bottom:24px; color:var(--primary);">Secure Inquiry Transmission</h3>
+                <form id="finovaContactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Legal Name Parameter</label>
+                        <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Corporate Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="john@company.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telephony Contact Line</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="+91 98765 43210" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Detailed Inquiry Description</label>
+                        <textarea id="message" class="form-control" rows="5" placeholder="Specify your architectural requirements..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Transmit Verified Message Package</button>
+                </form>
+            </div>
+
+            <div>
+                <h3 style="margin-bottom:24px; color:var(--primary);">Corporate Routing Anchors</h3>
+                <div class="glass-card" style="margin-bottom: 24px;">
+                    <p style="margin-bottom:12px;"><strong>🏢 Head Operations Desk:</strong> Coimbatore, Tamil Nadu, India</p>
+                    <p style="margin-bottom:12px;"><strong>📞 Telephony Hub Line:</strong> +91 98765 43210 (Global Access Desk)</p>
+                    <p style="margin-bottom:12px;"><strong>✉️ Encrypted Inbound Mail:</strong> contact@finovabank.com</p>
+                </div>
+
+                <h3 style="margin-bottom:20px; color:var(--primary);">Immediate Help Matrix</h3>
+                <div class="faq-item">
+                    <div class="faq-header">What is the processing time for form submissions? <span>+</span></div>
+                    <div class="faq-content"><p>Our communications team reviews and processes incoming submissions within 2 business hours.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-header">Can I schedule a secure phone consultation? <span>+</span></div>
+                    <div class="faq-content"><p>Yes, simply request an appointment through the message box, and a relationship manager will contact you.</p></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-bottom text-center" style="margin-top:0; padding-top:0; border:none;">
+            <p>&copy; 2026 Finova Bank Ltd. All global sovereign operational rights reserved structurally.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

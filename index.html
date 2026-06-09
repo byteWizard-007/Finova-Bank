@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finova Bank - Banking Made Simple, Secure and Smart</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Home Specific Core Graphic Styling */
+        .hero-section {
+            background: linear-gradient(135deg, #0A2540 0%, #1A365D 100%);
+            color: var(--bg-white);
+            padding: 180px 0 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-graphic {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+        .hero-svg-box {
+            width: 85%;
+            filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));
+            animation: float 4s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        .feature-icon, .service-icon {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .stats-section {
+            background: var(--primary);
+            color: var(--bg-white);
+            padding: 80px 0;
+        }
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+        /* Testimonial Core Architecture */
+        .testimonial-container {
+            position: relative;
+            height: 250px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .testimonial-slide {
+            position: absolute;
+            top: 0; left: 0; width: 100%; opacity: 0;
+            transition: opacity 0.6s ease-in-out;
+            text-align: center;
+        }
+        .testimonial-slide.active { opacity: 1; position: relative; }
+        /* FAQ Structural Core */
+        .faq-item {
+            background: var(--bg-white);
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+        .faq-header {
+            padding: 20px 24px;
+            background: #F8FAFC;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            color: var(--primary);
+        }
+        .faq-content {
+            padding: 0 24px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+            color: var(--text-light);
+        }
+        .faq-item.active .faq-content {
+            padding: 20px 24px;
+            max-height: 200px;
+        }
+        .cta-section {
+            background: linear-gradient(rgba(10,37,64,0.9), rgba(10,37,64,0.9)), repeating-linear-gradient(45deg, #1A365D, #1A365D 10px, #0A2540 10px, #0A2540 20px);
+            color: var(--bg-white);
+            text-center: center;
+            padding: 80px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="preloader"><div class="spinner"></div></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Finova <span>Bank</span></a>
+            <button class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="loans.html" class="nav-link">Loans</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="open-account.html" class="btn btn-accent">Open Account</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container grid-2">
+            <div>
+                <h1 style="font-size: 3.5rem; line-height: 1.2; margin-bottom: 24px;">Banking Made Simple, Secure and Smart</h1>
+                <p style="font-size: 1.25rem; margin-bottom: 40px; opacity: 0.9;">Manage your finances confidently with Finova Bank's modern digital banking solutions.</p>
+                <div style="display: flex; gap: 16px;">
+                    <a href="contact.html" class="btn btn-accent">Open Account</a>
+                    <a href="about.html" class="btn btn-outline" style="border-color: #fff; color: #fff;">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <svg class="hero-svg-box" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="50" y="80" width="400" height="260" rx="20" fill="#1A365D" stroke="#00D4B2" stroke-width="4"/>
+                    <rect x="80" y="120" width="340" height="50" rx="8" fill="#0A2540"/>
+                    <circle cx="120" cy="145" r="12" fill="#00D4B2"/>
+                    <line x1="150" y1="145" x2="300" y2="145" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+                    <rect x="80" y="190" width="150" height="110" rx="8" fill="rgba(255,255,255,0.1)"/>
+                    <rect x="250" y="190" width="170" height="110" rx="8" fill="rgba(0,212,178,0.1)"/>
+                    <circle cx="335" cy="245" r="25" fill="none" stroke="#00D4B2" stroke-width="5"/>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding container reveal">
+        <h2 class="section-title text-center">Engineered For Financial Excellence</h2>
+        <p class="section-subtitle text-center">Discover the specialized foundational assets driving our safe digital architecture system.</p>
+        <div class="grid-4">
+            <div class="glass-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>Secure Banking</h3>
+                <p style="color: var(--text-light); margin-top: 12px;">Advanced multi-layer security matrix keeping your accounts and transfers protected.</p>
+            </div>
+            <div class="glass-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Instant Transfers</h3>
+                <p style="color: var(--text-light); margin-top: 12px;">Move operational capital assets securely around the globe instantly with zero latency.</p>
+            </div>
+            <div class="glass-card">
+                <div class="feature-icon">📱</div>
+                <h3>Mobile Banking</h3>
+                <p style="color: var(--text-light); margin-top: 12px;">A high-performance banking hub sitting natively inside your handheld device ecosystem.</p>
+            </div>
+            <div class="glass-card">
+                <div class="feature-icon">📞</div>
+                <h3>24/7 Support</h3>
+                <p style="color: var(--text-light); margin-top: 12px;">Direct pipeline channels to expert customer assistance teams standing by continuously.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding reveal" style="background: #FFF;">
+        <div class="container">
+            <h2 class="section-title text-center">Tailored Financial Horizons</h2>
+            <p class="section-subtitle text-center">Providing bespoke personal and commercial platforms matching unique processing goals.</p>
+            <div class="grid-3">
+                <div class="glass-card">
+                    <div class="service-icon">💼</div>
+                    <h3>Savings Account</h3>
+                    <p style="color: var(--text-light); margin-bottom: 20px;">Maximize portfolio yields through highly optimized variable high-interest yield configurations.</p>
+                    <a href="services.html" style="color: var(--accent-hover); text-decoration: none; font-weight: 600;">Learn More &rarr;</a>
+                </div>
+                <div class="glass-card">
+                    <div class="service-icon">🏛️</div>
+                    <h3>Current Account</h3>
+                    <p style="color: var(--text-light); margin-bottom: 20px;">Seamless business execution mechanics managing intense merchant liquidity flow volumes.</p>
+                    <a href="services.html" style="color: var(--accent-hover); text-decoration: none; font-weight: 600;">Learn More &rarr;</a>
+                </div>
+                <div class="glass-card">
+                    <div class="service-icon">⏳</div>
+                    <h3>Fixed Deposit</h3>
+                    <p style="color: var(--text-light); margin-bottom: 20px;">Lock and insulate continuous compounding capital structures under rock-solid returns.</p>
+                    <a href="services.html" style="color: var(--accent-hover); text-decoration: none; font-weight: 600;">Learn More &rarr;</a>
+                </div>
+                <div class="glass-card">
+                    <div class="service-icon">🪙</div>
+                    <h3>Personal Loans</h3>
+                    <p style="color: var(--text-light); margin-bottom: 20px;">Acquire swift capital execution pathways via highly competitive rate systems.</p>
+                    <a href="loans.html" style="color: var(--accent-hover); text-decoration: none; font-weight: 600;">Learn More &rarr;</a>
+                </div>
+                <div class="glass-card">
+                    <div class="service-icon">💳</div>
+                    <h3>Credit Cards</h3>
+                    <p style="color: var(--text-light); margin-bottom: 20px;">Unlock global access lines loaded with premium tier privileges and reward frameworks.</p>
+                    <a href="services.html" style="color: var(--accent-hover); text-decoration: none; font-weight: 600;">Learn More &rarr;</a>
+                </div>
+                <div class="glass-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Business Banking</h3>
+                    <p style="color: var(--text-light); margin-bottom: 20px;">Enterprise operational solutions built specifically to scale dynamic modern corporate structures.</p>
+                    <a href="services.html" style="color: var(--accent-hover); text-decoration: none; font-weight: 600;">Learn More &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding container reveal">
+        <div class="grid-2">
+            <div>
+                <h2 class="section-title">Why Global Organizations & Millions Trust Finova</h2>
+                <p style="color: var(--text-light); margin-bottom: 30px;">We fuse traditional institutional safety structures with streamlined digital engineering architectures to keep your operations running seamlessly.</p>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+                    <li><strong>⭐ Trusted by Millions:</strong> Serving diverse verified active accounts globally.</li>
+                    <li><strong>🔒 Advanced Security:</strong> Implemented quantum-resistant database protection algorithms.</li>
+                    <li><strong>🚀 Fast Transactions:</strong> Sub-second computational processing latency architectures.</li>
+                    <li><strong>📍 Nationwide Service:</strong> Physical network footprints scaling into all major capital hubs.</li>
+                </ul>
+            </div>
+            <div style="text-align: center;">
+                <svg viewBox="0 0 400 400" width="80%" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="200" cy="200" r="160" fill="none" stroke="#0A2540" stroke-width="8"/>
+                    <circle cx="200" cy="200" r="130" fill="none" stroke="#00D4B2" stroke-width="4" stroke-dasharray="10 5"/>
+                    <path d="M150 200 L185 235 L260 160" fill="none" stroke="#00D4B2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container grid-4 text-center">
+            <div>
+                <div class="stat-number"><span class="counter" data-target="5">0</span>M+</div>
+                <p style="opacity: 0.8;">Active Global Customers</p>
+            </div>
+            <div>
+                <div class="stat-number"><span class="counter" data-target="100">0</span>+</div>
+                <p style="opacity: 0.8;">Premium Physical Branches</p>
+            </div>
+            <div>
+                <div class="stat-number">₹<span class="counter" data-target="500">0</span>Cr+</div>
+                <p style="opacity: 0.8;">Daily Transaction Volumes</p>
+            </div>
+            <div>
+                <div class="stat-number"><span class="counter" data-target="99">0</span>.9%</div>
+                <p style="opacity: 0.8;">System Uptime Matrix</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding container reveal">
+        <div class="grid-2">
+            <div style="text-align: center;">
+                <svg viewBox="0 0 300 500" width="65%" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="10" y="10" width="280" height="480" rx="30" fill="#0A2540" stroke="#E2E8F0" stroke-width="6"/>
+                    <rect x="25" y="40" width="250" height="400" rx="15" fill="#FFF"/>
+                    <circle cx="150" cy="25" r="4" fill="#E2E8F0"/>
+                    <rect x="40" y="60" width="220" height="80" rx="10" fill="#1A365D"/>
+                    <rect x="55" y="80" width="100" height="12" rx="4" fill="#00D4B2"/>
+                    <rect x="55" y="105" width="140" height="16" rx="4" fill="#FFF"/>
+                    <circle cx="220" cy="100" r="15" fill="rgba(255,255,255,0.2)"/>
+                </svg>
+            </div>
+            <div>
+                <h2 class="section-title">Finova Next-Gen Mobile Framework</h2>
+                <p class="section-subtitle" style="margin-left:0; text-align:left;">The complete command layout of a premium secure global financial terminal built directly for modern personal devices.</p>
+                <div style="margin-bottom: 20px;">
+                    <h3>✨ Modern Ecosystem Interface</h3>
+                    <p style="color: var(--text-light);">Instantly check balances, export clean ledgers, and manage capital liquidity lines smoothly from one screen.</p>
+                </div>
+                <div>
+                    <h3>🔒 Real-Time Transaction Security</h3>
+                    <p style="color: var(--text-light);">Immediate push notifications synced directly into your ledger systems via biological validation keys.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding reveal" style="background: var(--bg-white);">
+        <div class="container">
+            <h2 class="section-title text-center">Accelerated Financing Formats</h2>
+            <p class="section-subtitle text-center">Bespoke dynamic loan frameworks crafted explicitly around major long-term asset targets.</p>
+            <div class="grid-4">
+                <div class="glass-card text-center">
+                    <h4 style="font-size:1.25rem; margin-bottom:12px;">Home Loan</h4>
+                    <p style="color:var(--text-light); font-size:0.9rem; margin-bottom:20px;">Rates starting from 8.4% p.a.</p>
+                    <a href="loans.html" class="btn btn-outline" style="padding: 8px 16px; font-size:0.85rem;">View Strategy</a>
+                </div>
+                <div class="glass-card text-center">
+                    <h4 style="font-size:1.25rem; margin-bottom:12px;">Personal Loan</h4>
+                    <p style="color:var(--text-light); font-size:0.9rem; margin-bottom:20px;">Rates starting from 10.5% p.a.</p>
+                    <a href="loans.html" class="btn btn-outline" style="padding: 8px 16px; font-size:0.85rem;">View Strategy</a>
+                </div>
+                <div class="glass-card text-center">
+                    <h4 style="font-size:1.25rem; margin-bottom:12px;">Vehicle Loan</h4>
+                    <p style="color:var(--text-light); font-size:0.9rem; margin-bottom:20px;">Rates starting from 8.7% p.a.</p>
+                    <a href="loans.html" class="btn btn-outline" style="padding: 8px 16px; font-size:0.85rem;">View Strategy</a>
+                </div>
+                <div class="glass-card text-center">
+                    <h4 style="font-size:1.25rem; margin-bottom:12px;">Education Loan</h4>
+                    <p style="color:var(--text-light); font-size:0.9rem; margin-bottom:20px;">Rates starting from 7.9% p.a.</p>
+                    <a href="loans.html" class="btn btn-outline" style="padding: 8px 16px; font-size:0.85rem;">View Strategy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding container reveal">
+        <h2 class="section-title text-center">Endorsements From Our Clients</h2>
+        <p class="section-subtitle text-center">Read verified insights regarding corporate execution performance standards from real user entities.</p>
+        <div class="testimonial-container">
+            <div class="testimonial-slide active">
+                <p style="font-size: 1.25rem; font-style: italic; color: var(--primary); margin-bottom: 20px;">"Transitioning corporate capital accounts to Finova Bank fundamentally optimized our payroll processing velocity. The API validation tools execute transactions flawlessly."</p>
+                <strong>— Rajesh Kumar, Director of Operations at NeoTech Ltd</strong>
+            </div>
+            <div class="testimonial-slide">
+                <p style="font-size: 1.25rem; font-style: italic; color: var(--primary); margin-bottom: 20px;">"The retail asset interface functions incredibly cleanly. Managing multi-currency personal balances via the handheld client platform takes seconds."</p>
+                <strong>— Priya Sharma, International Asset Advisor</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding reveal" style="background: var(--bg-white);">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="section-title text-center">General System Operations FAQ</h2>
+            <p class="section-subtitle text-center">Immediate responses detailing the core mechanical behaviors of our digital accounts.</p>
+            
+            <div class="faq-item">
+                <div class="faq-header">How does the integrated dynamic validation matrix secure user assets? <span>+</span></div>
+                <div class="faq-content"><p>Finova utilizes quantum-insulated cryptographic hashing layers alongside structural dual-factor verification to secure active transmission paths continuously.</p></div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-header">Are international outbound wire transfers subject to processing latency delays? <span>+</span></div>
+                <div class="faq-content"><p>No. Our native networks interface directly with real-time settlement nodes to guarantee near-instant asset routing within 60 seconds.</p></div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-header">What exact documentation parameter validation checks apply to new accounts? <span>+</span></div>
+                <div class="faq-content"><p>Standard onboarding requires valid government identity certification records, verified tax registry linkages, and residential physical address proofing papers.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section text-center reveal">
+        <div class="container">
+            <h2 style="font-size:2.75rem; margin-bottom:20px;">Start Your Financial Journey Today</h2>
+            <p style="font-size:1.2rem; max-width:600px; margin:0 auto 40px auto; opacity:0.9;">Join millions of verified global operators accelerating their economic structures via Finova Bank digital frameworks.</p>
+            <a href="contact.html" class="btn btn-accent" style="padding:16px 40px; font-size:1.1rem;">Open an Account</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container grid-4">
+            <div>
+                <a href="index.html" class="logo" style="color:#FFF; margin-bottom:20px;">Finova <span>Bank</span></a>
+                <p style="font-size:0.9rem; margin-top:16px;">Next-generation institutional grade wealth configuration architecture engineered with fluid interface tools.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home Dashboard</a></li>
+                    <li><a href="about.html">Corporate DNA</a></li>
+                    <li><a href="services.html">Services Portfolio</a></li>
+                    <li><a href="loans.html">Loan Products</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Security Matrix Docs</a></li>
+                    <li><a href="#">Privacy Framework</a></li>
+                    <li><a href="#">Terms of Governance</a></li>
+                    <li><a href="#">Regulatory Filings</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Information</h3>
+                <p>📍 Coimbatore, Tamil Nadu, India</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉️ contact@finovabank.com</p>
+                <div class="footer-social">
+                    <a href="#">FB</a><a href="#">LN</a><a href="#">X</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom text-center">
+            <p>&copy; 2026 Finova Bank Ltd. All global sovereign operational rights reserved structurally.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">&uarr;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
